@@ -7,7 +7,7 @@ A premium-styled e-commerce application built with the MERN stack (MongoDB, Expr
 - **Product Catalog**: Fetched from MongoDB.
 - **Cart System**: LocalStorage access for guest users.
 - **Stripe Checkout**: Secure hosted payment page.
-- **Order Tracking**: Webhook listening for successful payments to create Orders in DB.
+- **Order Tracking**: Webhook listening for successful payments to create Orders in Database.
 
 ## Prerequisites
 - Node.js (v14+)
